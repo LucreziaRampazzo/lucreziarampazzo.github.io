@@ -12,6 +12,7 @@ Here, you can find my ongoing working papers and selected course papers that rep
 # Working Papers
 
 * **Lucrezia Rampazzo**, Filippo Gioachin (2026). Parental Job Loss and Children's Education in Germany and the UK.
+  
 ---
 # Course Papers 
 * **Lucrezia Rampazzo** (2025). The Hidden cost of unemployment: Union dissolution in the UK.
