@@ -19,7 +19,7 @@ My goal is to build a career that integrates research, teaching, and public enga
 
 
 
-**Find my full academic record, CV, research projects, working papers and contact details in the sections above.**
+**Find my CV, research projects, working papers, publications and contact details in the sections above.**
 
 
 
