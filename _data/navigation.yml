@@ -3,10 +3,10 @@
 main:
   - title: "CV"
     url: /cv/
+  - title: "Publications"
+    url: /publications/
   - title: "Working Papers"
     url: /working-papers/
   - title: "Research Projects"
     url: /research-projects/
- 
-    
 
